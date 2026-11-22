@@ -1,0 +1,4 @@
+done for DoCalcDouble1 ; m-ticks: 377.246
+done for DoCalcFloat1 ; m-ticks: 897.245
+done I3 for DoCalcDouble1 ; m-ticks: 2792.71
+done I3 for DoCalcFloat1 ; m-ticks: 2727.2
