@@ -1,0 +1,1295 @@
+now at 0.02 after 1864ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.04 after 4183ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.06 after 6499ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.08 after 8690ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.1 after 11097ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.12 after 13444ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.14 after 15830ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.16 after 18185ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.18 after 20211ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.2 after 22291ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.22 after 25119ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.24 after 28261ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.26 after 31677ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.28 after 35650ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.3 after 39322ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.32 after 42754ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.34 after 46073ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.36 after 49314ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.38 after 52360ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.4 after 55352ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.42 after 58138ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.44 after 61230ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.46 after 64132ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.48 after 66785ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.5 after 69616ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.52 after 71997ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.54 after 74884ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.56 after 77535ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.58 after 79746ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.6 after 81814ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.62 after 83852ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.64 after 85735ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.66 after 88387ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.68 after 91286ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.7 after 93708ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.72 after 96112ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.74 after 98350ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.76 after 100511ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.78 after 102777ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.8 after 104989ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.82 after 107127ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.84 after 109515ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.86 after 111928ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.88 after 114247ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.9 after 116716ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.92 after 119195ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.94 after 121521ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.96 after 123755ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 0.98 after 125871ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 1 after 128206ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 1.02 after 130389ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 1.04 after 132628ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 1.06 after 134763ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 1.08 after 136735ms
+name: current max dec len
+0.000000 len=8
+1.4013e-45 len=10
+1
+1
+
+now at 1.1 after 139343ms
+name: current max dec len
+10.000000 len=9
+10 len=2
+1092616192
+41200000
+
+now at 1.12 after 142855ms
+name: current max dec len
+10.000000 len=9
+10 len=6
+1092616192
+41200000
+
+now at 1.14 after 146803ms
+name: current max dec len
+100.000000 len=10
+100 len=6
+1120403456
+42c80000
+
+now at 1.16 after 150892ms
+name: current max dec len
+1000.000000 len=11
+1000 len=6
+1148846080
+447a0000
+
+now at 1.18 after 155473ms
+name: current max dec len
+10000.000000 len=12
+10000 len=6
+1176256512
+461c4000
+
+now at 1.2 after 159889ms
+name: current max dec len
+10000.000000 len=12
+10000 len=6
+1176256512
+461c4000
+
+now at 1.22 after 165026ms
+name: current max dec len
+100000.000000 len=13
+100000 len=6
+1203982336
+47c35000
+
+now at 1.24 after 169830ms
+name: current max dec len
+1000000.000000 len=14
+1e+06 len=6
+1232348160
+49742400
+
+now at 1.26 after 175253ms
+name: current max dec len
+10000000.000000 len=15
+1e+07 len=6
+1259902592
+4b189680
+
+now at 1.28 after 182584ms
+name: current max dec len
+10000000.000000 len=15
+1e+07 len=6
+1259902592
+4b189680
+
+now at 1.3 after 188035ms
+name: current max dec len
+100000000.000000 len=16
+1e+08 len=6
+1287568416
+4cbebc20
+
+now at 1.32 after 193406ms
+name: current max dec len
+1000000000.000000 len=17
+1e+09 len=5
+1315859240
+4e6e6b28
+
+now at 1.34 after 198855ms
+name: current max dec len
+1000000000.000000 len=17
+1e+09 len=6
+1315859240
+4e6e6b28
+
+now at 1.36 after 204904ms
+name: current max dec len
+10000000000.000000 len=18
+1e+10 len=6
+1343554297
+501502f9
+
+now at 1.38 after 211355ms
+name: current max dec len
+100000006144.000000 len=19
+1e+11 len=6
+1371161528
+51ba43b8
+
+now at 1.4 after 218742ms
+name: current max dec len
+1000000061440.000000 len=20
+1e+12 len=6
+1399379110
+5368d4a6
+
+now at 1.42 after 227199ms
+name: current max dec len
+1000000061440.000000 len=20
+1e+12 len=6
+1399379110
+5368d4a6
+
+now at 1.44 after 234783ms
+name: current max dec len
+10000000876544.000000 len=21
+1e+13 len=6
+1427211496
+551184e8
+
+now at 1.46 after 242347ms
+name: current max dec len
+100000000376832.000000 len=22
+1e+14 len=6
+1454761505
+56b5e621
+
+now at 1.48 after 249661ms
+name: current max dec len
+100000000376832.000000 len=22
+1e+14 len=6
+1454761505
+56b5e621
+
+now at 1.5 after 257225ms
+name: current max dec len
+1000000054099968.000000 len=23
+1e+15 len=6
+1482907562
+58635faa
+
+now at 1.52 after 264572ms
+name: current max dec len
+10000000272564224.000000 len=24
+1e+16 len=6
+1510874058
+5a0e1bca
+
+now at 1.54 after 272594ms
+name: current max dec len
+100000007020609536.000000 len=25
+1e+17 len=6
+1538368189
+5bb1a2bd
+
+now at 1.56 after 280860ms
+name: current max dec len
+100000007020609536.000000 len=25
+1e+17 len=5
+1538368189
+5bb1a2bd
+
+now at 1.58 after 290946ms
+name: current max dec len
+1000000053026226176.000000 len=26
+1e+18 len=6
+1566444396
+5d5e0b6c
+
+now at 1.6 after 302449ms
+name: current max dec len
+10000001080018075648.000000 len=27
+1e+19 len=6
+1594541860
+5f0ac724
+
+now at 1.62 after 314305ms
+name: current max dec len
+10000001080018075648.000000 len=27
+1e+19 len=6
+1594541860
+5f0ac724
+
+now at 1.64 after 324434ms
+name: current max dec len
+100000002004087734272.000000 len=28
+1e+20 len=6
+1621981420
+60ad78ec
+
+now at 1.66 after 336031ms
+name: current max dec len
+1000000020040877342720.000000 len=29
+1e+21 len=6
+1649989415
+6258d727
+
+now at 1.68 after 346847ms
+name: current max dec len
+10000000904096215203840.000000 len=30
+1e+22 len=6
+1678214777
+64078679
+
+now at 1.7 after 357865ms
+name: current max dec len
+10000000904096215203840.000000 len=30
+1e+22 len=6
+1678214777
+64078679
+
+now at 1.72 after 368832ms
+name: current max dec len
+100000006789162338353152.000000 len=31
+1e+23 len=6
+1705601047
+65a96817
+
+now at 1.74 after 380403ms
+name: current max dec len
+1000000013848427855085568.000000 len=32
+1e+24 len=6
+1733542428
+6753c21c
+
+now at 1.76 after 390518ms
+name: current max dec len
+1000000013848427855085568.000000 len=32
+1e+24 len=6
+1733542428
+6753c21c
+
+now at 1.78 after 403071ms
+name: current max dec len
+10000000714945030854279168.000000 len=33
+1e+25 len=6
+1761892690
+69045952
+
+now at 1.8 after 415908ms
+name: current max dec len
+100000002537764290115403776.000000 len=34
+1e+26 len=6
+1789226918
+6aa56fa6
+
+now at 1.82 after 428083ms
+name: current max dec len
+1000000062271131048573140992.000000 len=35
+1e+27 len=5
+1817103248
+6c4ecb90
+
+now at 1.84 after 440567ms
+name: current max dec len
+1000000062271131048573140992.000000 len=35
+1e+27 len=6
+1817103248
+6c4ecb90
+
+now at 1.86 after 453807ms
+name: current max dec len
+10000000622711310485731409920.000000 len=36
+1e+28 len=6
+1845575482
+6e013f3a
+
+now at 1.88 after 466127ms
+name: current max dec len
+100000001504746621987668885504.000000 len=37
+1e+29 len=6
+1872858888
+6fa18f08
+
+now at 1.9 after 479177ms
+name: current max dec len
+100000001504746621987668885504.000000 len=37
+1e+29 len=6
+1872858888
+6fa18f08
+
+now at 1.92 after 493174ms
+name: current max dec len
+1000000015047466219876688855040.000000 len=38
+1e+30 len=6
+1900671690
+7149f2ca
+
+now at 1.94 after 506622ms
+name: current max dec len
+10000000452706117102424182226944.000000 len=39
+1e+31 len=6
+1929146237
+72fc6f7d
+
+now at 1.96 after 519084ms
+name: current max dec len
+100000003318135351409612647563264.000000 len=40
+1e+32 len=6
+1956496814
+749dc5ae
+
+now at 1.98 after 532922ms
+name: current max dec len
+100000003318135351409612647563264.000000 len=40
+1e+32 len=6
+1956496814
+749dc5ae
+
+now at 2 after 546667ms
+name: current max dec len
+1000000071866979741764260066230272.000000 len=41
+1e+33 len=6
+1984247578
+7645371a
+
+now at 2.02 after 560508ms
+name: current max dec len
+10000000409184787596297531937521664.000000 len=42
+1e+34 len=6
+2012644576
+77f684e0
+
+now at 2.04 after 574637ms
+name: current max dec len
+10000000409184787596297531937521664.000000 len=42
+1e+34 len=6
+2012644576
+77f684e0
+
+now at 2.06 after 588952ms
+name: current max dec len
+100000004091847875962975319375216640.000000 len=43
+1e+35 len=6
+2040140556
+799a130c
+
+now at 2.08 after 601992ms
+name: current max dec len
+1000000040918478759629753193752166400.000000 len=44
+1e+36 len=6
+2067830735
+7b4097cf
+
+now at 2.1 after 615871ms
+name: current max dec len
+10000000567641112624826207124609564672.000000 len=45
+1e+37 len=5
+2096152003
+7cf0bdc3
+
+now at 2.12 after 629135ms
+name: current max dec len
+10000000567641112624826207124609564672.000000 len=45
+1e+37 len=6
+2096152003
+7cf0bdc3
+
+now at 2.14 after 642774ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.16 after 644685ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.18 after 647330ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.2 after 649783ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.22 after 652107ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.24 after 654396ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.26 after 656828ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.28 after 659220ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.3 after 661551ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.32 after 663885ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.34 after 665828ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.36 after 668223ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.38 after 670829ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.4 after 673315ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=5
+2123789978
+7e96769a
+
+now at 2.42 after 675682ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.44 after 678082ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.46 after 680408ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.48 after 683033ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.5 after 685411ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.52 after 687914ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.54 after 690687ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.56 after 693173ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.58 after 695995ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.6 after 698514ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.62 after 700866ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.64 after 703568ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.66 after 706037ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.68 after 708443ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.7 after 710879ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.72 after 712982ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=5
+2123789978
+7e96769a
+
+now at 2.74 after 715151ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.76 after 717231ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.78 after 719323ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.8 after 721392ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.82 after 723874ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.84 after 726582ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.86 after 729354ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.88 after 731961ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.9 after 734132ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.92 after 736546ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.94 after 738789ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.96 after 741090ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 2.98 after 743673ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3 after 745888ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.02 after 748144ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.04 after 750757ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.06 after 753164ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=5
+2123789978
+7e96769a
+
+now at 3.08 after 755769ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.1 after 758302ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.12 after 761014ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.14 after 764043ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.16 after 766789ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.18 after 769105ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.2 after 771751ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.22 after 774228ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.24 after 776485ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.26 after 780692ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.28 after 785513ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.3 after 790066ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.32 after 795020ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.34 after 800029ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.36 after 805151ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.38 after 811154ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.4 after 818850ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.42 after 824795ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=5
+2123789978
+7e96769a
+
+now at 3.44 after 830750ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.46 after 835341ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.48 after 840238ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.5 after 845628ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.52 after 851776ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.54 after 858449ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.56 after 865676ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.58 after 873787ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.6 after 881273ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.62 after 889930ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.64 after 898250ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.66 after 907185ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.68 after 915470ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+
+now at 3.7 after 924094ms
+name: current max dec len
+100000006944061726476491472742798852096.000000 len=46
+1e+38 len=6
+2123789978
+7e96769a
+

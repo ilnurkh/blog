@@ -1,0 +1,159 @@
+name: nl_max
+340282346638528859811704183484516925440.000000 len=46
+3.40282e+38 len=11
+340282346638528859811704183484516925440.000000 (sprintf) len=46
+2139095039
+7f7fffff
+
+now at 0.02 after 2708ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.04 after 5253ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.06 after 8098ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.08 after 10866ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.1 after 13622ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.12 after 16330ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.14 after 18912ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.16 after 21430ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.18 after 23998ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.2 after 26356ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.22 after 29609ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.24 after 32582ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.26 after 35619ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.28 after 38688ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.3 after 41543ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.32 after 44367ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.34 after 47553ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.36 after 51243ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
+now at 0.38 after 54528ms
+name: current max auto len
+0.000000 len=8
+1.4013e-45 len=10
+0.000000 (sprintf) len=8
+1
+1
+
