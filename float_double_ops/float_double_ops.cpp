@@ -15,10 +15,6 @@ __attribute__((noinline)) void DoIter(const F& f, const char name[]) {
     auto actionsStarted = std::chrono::high_resolution_clock::now();
 
     for(size_t i = 0; i != size_t(1e8); ++i) {
-        // asm volatile(
-        // "xorps %%xmm0, %%xmm0\n\t"
-        // "xorps %%xmm1, %%xmm1"
-        // ::: "xmm0", "xmm1");
         f(1e6, 10e6, 30e6);
     }
     auto actionsFinished = std::chrono::high_resolution_clock::now();
