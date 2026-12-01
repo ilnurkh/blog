@@ -28,7 +28,7 @@ void doDump(FBits x, std::string n) {
     std::cout << x.fl << " len=" << std::string_view(tmp.str()).length() << std::endl;
 
     char buf[1024];
-    sprintf(buf, "%f", x.fl);
+    snprintf(buf, 1024, "%f", x.fl);
     std::cout << std::string_view(buf) << " (sprintf) len=" << std::string_view(buf).length() << std::endl;
 
     std::cout << x.bits << std::endl;
@@ -46,7 +46,7 @@ uint32_t CalcAutoLen(FBits x) {
 }
 uint32_t CalcSprintfLen(FBits x) {
     char buf[1024];
-    sprintf(buf, "%f", x.fl);
+    snprintf(buf, 1024, "%f", x.fl);
     return std::string_view(buf).length();
 }
 
@@ -125,10 +125,10 @@ void DoBrutForce(Func f, std::string name) {
 int main() {
     doDump({.fl = std::numeric_limits<float>::max()}, "nl_max");
 
-    // DoBrutForceThreaded(CalcSprintfLen, 6, "max auto len threaded-6");
-    // DoBrutForceThreaded(CalcDecLen, 6, "max dec len threaded");
-    // DoBrutForceThreaded(CalcAutoLen, 6, "max auto len threaded-6");
-    DoBrutForce(CalcSprintfLen, "max auto len");
+    DoBrutForceThreaded(CalcSprintfLen, 6, "max auto len threaded-6");
+    DoBrutForceThreaded(CalcDecLen, 6, "max dec len threaded");
+    DoBrutForceThreaded(CalcAutoLen, 6, "max auto len threaded-6");
+    // DoBrutForce(CalcSprintfLen, "max auto len");
     DoBrutForce(CalcAutoLen, "max auto len");
     // DoBrutForce(CalcDecLen, "max dec len");
 
