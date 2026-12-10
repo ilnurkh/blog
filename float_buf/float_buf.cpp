@@ -1,3 +1,4 @@
+#include <charconv>
 #include <cstdint>
 #include <cstdio>
 #include <deque>
@@ -25,7 +26,7 @@ void doDump(FBits x, std::string n) {
     std::cout << std::to_string(x.fl) << " len=" << std::to_string(x.fl).length() << std::endl;
     std::strstream tmp;
     tmp << x.fl;
-    std::cout << x.fl << " len=" << std::string_view(tmp.str()).length() << std::endl;
+    std::cout << x.fl << " len=" << tmp.pcount() << std::endl;
 
     char buf[1024];
     snprintf(buf, 1024, "%f", x.fl);
@@ -42,7 +43,7 @@ uint32_t CalcDecLen(FBits x) {
 uint32_t CalcAutoLen(FBits x) {
     std::strstream tmp;
     tmp << x.fl;
-    return std::string_view(tmp.str()).length();
+    return tmp.pcount();
 }
 uint32_t CalcSprintfLen(FBits x) {
     char buf[1024];
@@ -65,7 +66,7 @@ struct TBestState {
 };
 
 template<class Func>
-void DoBrutForceThreaded(Func f, size_t threads, std::string name) {
+void DoBrutForceThreaded(Func f, size_t threads, std::string name, uint32_t limit) {
     std::deque<std::thread> treads;
 
     std::mutex lock;
@@ -74,9 +75,8 @@ void DoBrutForceThreaded(Func f, size_t threads, std::string name) {
     for(size_t t = 0; t < threads; ++ t) {
         treads.emplace_back([&, t]() {
             TBestState localResult;
-            localResult.BestN = threads + t;
-
-            for(uint32_t i = localResult.BestN; i >= threads ; i += threads) {
+            for(uint64_t n = 1 + t; n <= limit; n += threads) {
+                const auto i = static_cast<uint32_t>(n);
                 if (i % 20'000'000 == 0) {
                     auto milliseconds = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::system_clock::now() - start);
                     std::cout << "now at " << i / 1e9 << " after " <<  milliseconds << std::endl;
@@ -97,17 +97,19 @@ void DoBrutForceThreaded(Func f, size_t threads, std::string name) {
     for(auto& t : treads) {
         t.join();
     }
-
+    auto milliseconds = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::system_clock::now() - start);
 
     doDump({.bits = result.BestN}, name);
+    std::cout << "done " << name << " in" <<  milliseconds << std::endl << std::endl;
 }
 
 template<class Func>
-void DoBrutForce(Func f, std::string name) {
+void DoBrutForce(Func f, std::string name, uint32_t limit) {
     const auto start = std::chrono::system_clock::now();
     uint32_t best = 0;
     size_t bestN = 1;
-    for(uint32_t i = 1; i  != 0 ; ++i) {
+    for(uint64_t n = 1; n <= limit; ++n) {
+        const auto i = static_cast<uint32_t>(n);
         if (i % 20'000'000 == 0) {
             auto milliseconds = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::system_clock::now() - start);
             std::cout << "now at " << i / 1e9 << " after " <<  milliseconds << std::endl;
@@ -119,18 +121,52 @@ void DoBrutForce(Func f, std::string name) {
             bestN = curLen;
         }
     }
+    auto milliseconds = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::system_clock::now() - start);
+    std::cout << "done in " <<  milliseconds << std::endl;
     doDump({.bits = best}, name);
+    std::cout << "finished " << name << std::endl<< std::endl;
 }
 
-int main() {
+int main(int argc, char** argv) {
+    const std::string_view filter = argc > 1 ? argv[1] : "";
+    uint32_t limit = std::numeric_limits<uint32_t>::max();
+    if (argc > 2) {
+        const std::string_view arg = argv[2];
+        const auto end = arg.data() + arg.size();
+        const auto [ptr, err] = std::from_chars(arg.data(), end, limit);
+        if (argc > 3 || err != std::errc{} || ptr != end || limit == 0) {
+            std::cerr << "Usage: " << argv[0] << " [substring [max_bits: 1..4294967295]]\n";
+            return 1;
+        }
+    }
     doDump({.fl = std::numeric_limits<float>::max()}, "nl_max");
 
-    DoBrutForceThreaded(CalcSprintfLen, 6, "max auto len threaded-6");
-    DoBrutForceThreaded(CalcDecLen, 6, "max dec len threaded");
-    DoBrutForceThreaded(CalcAutoLen, 6, "max auto len threaded-6");
-    // DoBrutForce(CalcSprintfLen, "max auto len");
-    DoBrutForce(CalcAutoLen, "max auto len");
-    // DoBrutForce(CalcDecLen, "max dec len");
+    struct Benchmark {
+        std::string_view name;
+        uint32_t (*func)(FBits);
+        size_t threads;
+    };
+    const Benchmark benchmarks[] = {
+        {"CalcSprintfLen/threaded-6", CalcSprintfLen, 6},
+        {"CalcDecLen/threaded-6", CalcDecLen, 6},
+        {"CalcAutoLen/threaded-6", CalcAutoLen, 6},
+        {"CalcAutoLen/serial", CalcAutoLen, 1},
+    };
+    bool matched = false;
+    for (const auto& bench : benchmarks) {
+        if (!filter.empty() && !bench.name.contains(filter)) continue;
+        matched = true;
+        std::cout << "starting " << bench.name << std::endl;
+        if (bench.threads == 1) {
+            DoBrutForce(bench.func, std::string(bench.name), limit);
+        } else {
+            DoBrutForceThreaded(bench.func, bench.threads, std::string(bench.name), limit);
+        }
+    }
+    if (!matched) {
+        std::cerr << "No benchmark matches: " << filter << '\n';
+        return 1;
+    }
 
 
     doDump({.fl = std::numeric_limits<float>::max()}, "nl_max");
